@@ -1,0 +1,35 @@
+<?php
+require_once __DIR__ . "/../config/database.php";
+require_once __DIR__ . "/../config/session.php";
+
+if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+    header("Location: ../login.php");
+    exit();
+}
+
+$email = trim($_POST["email"] ?? "");
+$password = $_POST["password"] ?? "";
+
+if ($email === "" || $password === "") {
+    header("Location: ../login.php?error=invalid");
+    exit();
+}
+
+$stmt = $pdo->prepare(
+    "SELECT id, name, email, password FROM users WHERE email = :email"
+);
+$stmt->execute([":email" => $email]);
+$user = $stmt->fetch();
+
+if (!$user || !password_verify($password, $user["password"])) {
+    header("Location: ../login.php?error=invalid");
+    exit();
+}
+
+session_regenerate_id(true);
+$_SESSION["user_id"] = $user["id"];
+$_SESSION["name"] = $user["name"];
+$_SESSION["email"] = $user["email"];
+
+header("Location: ../index.php");
+exit();

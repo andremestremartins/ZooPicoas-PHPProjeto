@@ -1,5 +1,7 @@
 <?php
 
+require_once __DIR__ . "/../config/session.php";
+
 $pageTitle = "ZooPicoas";
 
 ?>
@@ -116,9 +118,16 @@ $pageTitle = "ZooPicoas";
     </nav>
 
     <div class="nav-actions">
-        <a href="login.php" class="profile-btn" aria-label="A minha conta">
-            <i class="fa-regular fa-user"></i>
-        </a>
+        <?php if (isset($_SESSION["user_id"])): ?>
+            <span class="account-name"><?= htmlspecialchars($_SESSION["name"], ENT_QUOTES, "UTF-8"); ?></span>
+            <a href="logout.php" class="profile-btn" aria-label="Terminar sessão">
+                <i class="fa-solid fa-right-from-bracket"></i>
+            </a>
+        <?php else: ?>
+            <a href="login.php" class="profile-btn" aria-label="A minha conta">
+                <i class="fa-regular fa-user"></i>
+            </a>
+        <?php endif; ?>
         <button onclick="PesquiseMode(true)" class="profile-btn" aria-label="Pesquisar">
             <i class="fa-solid fa-magnifying-glass"></i>
         </button>
