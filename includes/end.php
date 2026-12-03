@@ -36,6 +36,6 @@
         </div>
     </div>
 </footer>
-<script src="./public/js/script.js"></script>
+<script src="./assets/js/script.js"></script>
 </body>
 </html>

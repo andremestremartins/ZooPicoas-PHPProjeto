@@ -18,7 +18,7 @@ $error = $errors[$_GET["error"] ?? ""] ?? "";
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Criar conta | ZooPicoas</title>
-    <link rel="stylesheet" href="./public/css/style.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body class="auth-page">
     <main class="auth-card">
