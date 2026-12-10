@@ -8,7 +8,7 @@ require_once "includes/header.php";
     <section id="hero" class="hero">
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <p class="eyebrow">Zoo de Lisboa</p>
+            <p class="eyebrow">Zoo de Picoas</p>
             <h1>A natureza está mais perto do que imaginas.</h1>
             <p class="hero-text">Descobre espécies extraordinárias, histórias de conservação e momentos para recordar em família.</p>
             <div class="hero-actions">
