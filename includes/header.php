@@ -2,7 +2,8 @@
 
 require_once __DIR__ . "/../config/session.php";
 
-$pageTitle = "ZooPicoas";
+$pageTitle = $pageTitle ?? "ZooPicoas";
+$pageStyles = $pageStyles ?? [];
 
 ?>
 <!DOCTYPE html> 
@@ -13,6 +14,9 @@ $pageTitle = "ZooPicoas";
     <title><?php echo htmlspecialchars($pageTitle); ?></title>
     <script src="https://kit.fontawesome.com/17afc949a2.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="./assets/css/style.css">
+    <?php foreach ($pageStyles as $styleFile): ?>
+        <link rel="stylesheet" href="./assets/css/<?= htmlspecialchars($styleFile, ENT_QUOTES, "UTF-8"); ?>">
+    <?php endforeach; ?>
 </head>
 <body>
 <header id="header">
@@ -32,7 +36,6 @@ $pageTitle = "ZooPicoas";
 
             <div class="dropdown-menu">
                 <section class="dropdown-intro">
-                    <span class="dropdown-tag">ZOOPICOAS</span>
                     <h3>Descobre o nosso mundo.</h3>
                     <p>Conhece melhor o nosso Zoo, a sua história e missão.</p>
                 </section>
@@ -61,7 +64,6 @@ $pageTitle = "ZooPicoas";
 
             <div class="dropdown-menu">
                 <section class="dropdown-intro">
-                    <span class="dropdown-tag">PLANEIA A TUA VISITA</span>
                     <h3>Uma aventura espera por ti.</h3>
                     <p>Prepara a tua visita e descobre tudo o que precisas de saber.</p>
                 </section>
@@ -94,7 +96,6 @@ $pageTitle = "ZooPicoas";
 
             <div class="dropdown-menu">
                 <section class="dropdown-intro">
-                    <span class="dropdown-tag">O NOSSO COMPROMISSO</span>
                     <h3>Proteger a vida selvagem.</h3>
                     <p>Descobre o nosso trabalho na proteção das espécies.</p>
                 </section>

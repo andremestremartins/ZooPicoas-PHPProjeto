@@ -1,0 +1,294 @@
+/* Homepage - ZooPicoas */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    height: 88vh;
+    min-height: 560px;
+    background-image: url("../images/home/hero.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 15, 12, 0.52);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 84px 24px 0;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 5vw, 68px);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    margin-top: 14px;
+    max-width: 460px;
+    font-size: 18px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* Secções gerais */
+.home-section {
+    padding: 80px 0;
+    background: #f7f7f2;
+}
+
+.home-section-alt {
+    background: #ffffff;
+    border-top: 1px solid #e6e7e2;
+    border-bottom: 1px solid #e6e7e2;
+}
+
+.section-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.section-top h2,
+.info-text h2 {
+    font-size: clamp(28px, 3.2vw, 38px);
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+    color: #18201c;
+}
+
+.simple-link {
+    color: #18201c;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.simple-link:hover {
+    color: var(--primary);
+}
+
+/* Animais em destaque */
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.animal-item {
+    background: #ffffff;
+    border: 1px solid #e6e7e2;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.animal-photo {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #e5e5e0;
+}
+
+.animal-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.animal-item:hover .animal-photo img {
+    transform: scale(1.03);
+}
+
+.animal-meta {
+    padding: 18px 20px;
+}
+
+.animal-meta h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #18201c;
+}
+
+.animal-meta p {
+    margin-top: 4px;
+    font-size: 14px;
+    color: #667068;
+}
+
+/* Informações da visita */
+.info-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+}
+
+.info-text > p {
+    margin-top: 10px;
+    color: #5d665f;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.info-list {
+    margin: 28px 0;
+    border-top: 1px solid #e6e7e2;
+}
+
+.info-list div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #e6e7e2;
+    font-size: 15px;
+}
+
+.info-list dt {
+    font-weight: 600;
+    color: #18201c;
+}
+
+.info-list dd {
+    color: #5d665f;
+    text-align: right;
+}
+
+.info-list a {
+    color: var(--primary-hover);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.info-list a:hover {
+    text-decoration: underline;
+}
+
+.info-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.info-photo {
+    border-radius: 6px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: #e5e5e0;
+}
+
+.info-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Classes de animais */
+.classes-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.class-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 24px 16px;
+    background: #ffffff;
+    border: 1px solid #e6e7e2;
+    border-radius: 6px;
+    color: #18201c;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.class-box:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.class-box img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.class-box strong {
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .featured-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .info-split {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .classes-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .hero {
+        height: 76vh;
+        min-height: 460px;
+    }
+
+    .home-section {
+        padding: 56px 0;
+    }
+
+    .featured-grid,
+    .classes-row {
+        grid-template-columns: 1fr;
+    }
+
+    .info-list div {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .info-list dd {
+        text-align: left;
+    }
+}

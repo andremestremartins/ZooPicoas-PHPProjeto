@@ -18,13 +18,13 @@ $error = $errors[$_GET["error"] ?? ""] ?? "";
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Entrar | ZooPicoas</title>
     <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/auth.css">
 </head>
 <body class="auth-page">
     <main class="auth-card">
         <a class="auth-logo" href="index.php" aria-label="ZooPicoas">
             <img src="./assets/images/logos/logoLaranja.png" alt="Zoo de Picoas">
         </a>
-        <p class="eyebrow dark">Bem-vindo de volta</p>
         <h1>Entrar</h1>
         <p class="auth-description">Inicia sessão na tua conta ZooPicoas.</p>
 
