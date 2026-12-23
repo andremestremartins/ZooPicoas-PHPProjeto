@@ -7,7 +7,7 @@ if (basename($_SERVER['PHP_SELF']) === 'config.php') {
 $host = "localhost";
 $dbname = "zoo_picoas_db";
 $username = "root";
-$password = "123";
+$password = "";
 
 $base_url = "http://localhost/PHP/LOGIN";
 

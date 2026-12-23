@@ -24,18 +24,18 @@ require_once "includes/header.php";
                         <h2>Mamíferos</h2>
                         <p>Tigres, leões, pandas e outras espécies fascinantes dos cinco continentes.</p>
                     </div>
-                    <span class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></span>
+                    <a href="especies.php?especie=mamiferos" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/TigreMamiferoDIV.png" class="tigre" alt="Mamíferos">
             </article>
 
-            <article class="classeContainer classe-aves">
+            <article class="classeContainer classe-aves"> 
                 <div class="classe-info">
                     <div>
                         <h2>Aves</h2>
                         <p>Cores vibrantes, cantos únicos e aves exóticas em habitats amplos.</p>
                     </div>
-                    <span class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></span>
+                    <a href="especies.php?especie=aves" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/PapagaioAveDIV.png" class="papagaio" alt="Aves">
             </article>
@@ -46,7 +46,7 @@ require_once "includes/header.php";
                         <h2>Répteis</h2>
                         <p>Mestres da camuflagem e sobrevivência adaptados aos climas mais extremos.</p>
                     </div>
-                    <span class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></span>
+                    <a href="especies.php?especie=repteis" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/CamaleaoReptilDIV.png" class="camaleao" alt="Répteis">
             </article>
@@ -57,7 +57,7 @@ require_once "includes/header.php";
                         <h2>Anfíbios e Outros</h2>
                         <p>Espécies que vivem entre a água e a terra, essenciais para o equilíbrio natural.</p>
                     </div>
-                    <span class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></span>
+                    <a href="especies.php?especie=anfibios" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/SapoAnfibioDIV.png" class="sapo" alt="Anfíbios e Outros">
             </article>

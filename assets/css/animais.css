@@ -102,7 +102,6 @@
     box-shadow: 0 30px 65px -24px rgba(10, 18, 14, 0.6);
 }
 
-/* Temas de cor por classe */
 .classe-mamiferos {
     --card-bg-start: #241409;
     --card-bg-end: #5a2e10;
@@ -170,6 +169,7 @@
     color: var(--text-light);
     font-size: 13px;
     font-weight: 600;
+    text-decoration: none;
     backdrop-filter: blur(8px);
     transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
 }
@@ -188,7 +188,7 @@
     transform: translateX(4px);
 }
 
-/* Imagens recortadas (PNG transparente) */
+
 .classeContainer img {
     position: absolute;
     pointer-events: none;
@@ -219,7 +219,7 @@
     width: 60%;
     max-width: 340px;
     right: -26px;
-    bottom: -6px;
+    bottom: -20px;
     transform-origin: right center;
 }
 
@@ -231,7 +231,6 @@
     transform-origin: bottom center;
 }
 
-/* Micro-animações no hover */
 .classeContainer:hover .tigre {
     transform: scale(1.06) translateY(-6px); bottom: -46px;
 }
