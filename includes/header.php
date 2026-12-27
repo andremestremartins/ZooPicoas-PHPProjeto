@@ -2,8 +2,8 @@
 
 require_once __DIR__ . "/../config/session.php";
 
-$pageTitle = $pageTitle ?? "ZooPicoas";
-$pageStyles = $pageStyles ?? [];
+$tituloPagina = $tituloPagina ?? $pageTitle ?? "ZooPicoas";
+$estilosPagina = $estilosPagina ?? $pageStyles ?? [];
 
 ?>
 <!DOCTYPE html> 
@@ -11,11 +11,11 @@ $pageStyles = $pageStyles ?? [];
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo htmlspecialchars($pageTitle); ?></title>
+    <title><?php echo htmlspecialchars($tituloPagina); ?></title>
     <script src="https://kit.fontawesome.com/17afc949a2.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="./assets/css/style.css">
-    <?php foreach ($pageStyles as $styleFile): ?>
-        <link rel="stylesheet" href="./assets/css/<?= htmlspecialchars($styleFile, ENT_QUOTES, "UTF-8"); ?>">
+    <?php foreach ($estilosPagina as $ficheiroEstilo): ?>
+        <link rel="stylesheet" href="./assets/css/<?= htmlspecialchars($ficheiroEstilo, ENT_QUOTES, "UTF-8"); ?>">
     <?php endforeach; ?>
 </head>
 <body>
@@ -105,7 +105,7 @@ $pageStyles = $pageStyles ?? [];
                         <i class="fa-solid fa-leaf"></i>
                         <span><strong>Conservação</strong><small>O nosso compromisso</small></span>
                     </a>
-                    <a href="especies.php" class="dropdown-item">
+                    <a href="especies-ameacadas.php" class="dropdown-item">
                         <i class="fa-solid fa-earth-europe"></i>
                         <span><strong>Espécies ameaçadas</strong><small>Conhece as espécies em risco</small></span>
                     </a>

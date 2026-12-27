@@ -18,3 +18,29 @@ function PesquiseMode(bool) {
     PesquiseHeader.classList.toggle('none', !bool);
     
 }
+
+const FormularioBot = document.getElementById('FormularioBot');
+const BotMensagens = document.getElementById('BotMensagens');
+const CampoMensagemBot = document.getElementById('CampoMensagemBot');
+
+
+if (FormularioBot && BotMensagens && CampoMensagemBot) {
+    FormularioBot.addEventListener('submit', (evento) => {
+        evento.preventDefault();
+        const Texto = CampoMensagemBot.value.trim();
+        if (!Texto) return;
+
+        const BalaoUtilizador = document.createElement('div');
+        BalaoUtilizador.className = 'MensagemUtilizador';
+        BalaoUtilizador.textContent = Texto;
+        BotMensagens.appendChild(BalaoUtilizador);
+
+        const BalaoBot = document.createElement('div');
+        BalaoBot.className = 'MensagemBot';
+        BalaoBot.textContent =  null;
+        BotMensagens.appendChild(BalaoBot);
+
+        CampoMensagemBot.value = '';
+        BotMensagens.scrollTop = BotMensagens.scrollHeight;
+    });
+}

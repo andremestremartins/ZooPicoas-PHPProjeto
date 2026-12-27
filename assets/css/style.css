@@ -518,3 +518,181 @@ header.scrolled {
     white-space: nowrap;
     border: 0;
 }
+/*BOT*/
+.mainBot {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1100;
+    width: 74px;
+    height: 74px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    border-radius: 12% 100% 100% 100% / 12% 100% 100% 100%;
+    corner-shape: round;
+    overflow: hidden;
+    transition: width 0.35s ease, height 0.35s ease, border-radius 0.35s ease, padding 0.35s ease;
+}
+
+.mainBot img {
+    width: 70px;
+    object-fit: contain;
+    display: block;
+    cursor: pointer;
+}
+
+.mainBot.aberto {
+    width: 390px;
+    height: 460px;
+    max-width: calc(100vw - 32px);
+    padding: 48px 38px 54px 64px;
+    border-radius: 27% 47% 55% 39% / 49% 22% 26% 90%;
+    corner-shape: round;
+}
+
+.mainBot.aberto img {
+    display: none;
+}
+
+.chabotOpen {
+    display: none;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    color: #ffffff;
+}
+
+.mainBot.aberto .chabotOpen {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.CabecalhoBot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 4px 6px;
+    background: transparent;
+    color: #ffffff;
+}
+
+.CabecalhoBot h1 {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+
+
+.FecharBot {
+    background: rgba(255, 255, 255, 0.2);
+    border: 0;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.FecharBot:hover {
+    background: rgba(255, 255, 255, 0.32);
+}
+
+.BotMensagens {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    overflow-y: auto;
+    border-radius: 14px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 200, 140, 0.35) transparent;
+}
+
+.BotMensagens::-webkit-scrollbar {
+    width: 6px;
+}
+
+.BotMensagens::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.BotMensagens::-webkit-scrollbar-button {
+    display: none;
+}
+
+.BotMensagens::-webkit-scrollbar-thumb {
+    background: rgba(255, 200, 140, 0.35);
+    border-radius: 9999px;
+}
+
+
+.MensagemBot,
+.MensagemUtilizador {
+    max-width: 88%;
+    padding: 9px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.MensagemBot {
+    align-self: flex-start;
+    background: #ffffff;
+    color: #18201c;
+}
+
+.MensagemUtilizador {
+    align-self: flex-end;
+    background: #18201c;
+    color: #ffffff;
+}
+
+.FormularioBot {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 2px 0 0;
+    background: transparent;
+}
+
+.FormularioBot input {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 10px;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    color: #18201c;
+}
+
+.FormularioBot input:focus {
+    outline: none;
+}
+
+.FormularioBot button {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 10px;
+    background: #ffffff;
+    color: var(--primary);
+    font-size: 13px;
+    transition: transform 0.2s ease;
+}
+
+

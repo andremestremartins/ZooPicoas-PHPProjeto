@@ -3,6 +3,7 @@ $pageTitle = "ZooPicoas";
 $pageStyles = ["home.css"];
 
 require_once "includes/header.php";
+require_once "chatbot.php";
 ?>
 
 <main>

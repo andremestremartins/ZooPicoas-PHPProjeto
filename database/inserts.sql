@@ -471,7 +471,7 @@ INSERT INTO users (name, email, password, role, phone, bio) VALUES
 -- Bilhetes (15 registos)
 INSERT INTO tickets (user_id, ticket_type_id, pin, quantity, total_price, visit_date, status, used_at) VALUES
 ((SELECT id FROM users WHERE email = 'carla.ferreira@zoopicoas.pt'), (SELECT id FROM ticket_types WHERE name = 'Adulto'), 'ZP-10001A', 2, 49.00, '2026-12-28', 'pending', NULL),
-((SELECT id FROM users WHERE email = 'diogo.mendes@zoopicoas.pt'), (SELECT id FROM ticket_types WHERE name = 'Família'), 'ZP-10002B', 1, 68.00, '2026-12-20', 'used', '2026-12-20 10:15:00'),
+((SELECT id FROM users WHERE email =  'diogo.mendes@zoopicoas.pt'), (SELECT id FROM ticket_types WHERE name = 'Família'), 'ZP-10002B', 1, 68.00, '2026-12-20', 'used', '2026-12-20 10:15:00'),
 ((SELECT id FROM users WHERE email = 'ines.rodrigues@zoopicoas.pt'), (SELECT id FROM ticket_types WHERE name = 'Estudante'), 'ZP-10003C', 1, 18.00, '2026-12-19', 'used', '2026-12-19 11:02:00'),
 ((SELECT id FROM users WHERE email = 'joao.almeida@zoopicoas.pt'), (SELECT id FROM ticket_types WHERE name = 'Adulto'), 'ZP-10004D', 1, 24.50, '2026-12-29', 'pending', NULL),
 ((SELECT id FROM users WHERE email = 'mariana.sousa@zoopicoas.pt'), (SELECT id FROM ticket_types WHERE name = 'Estudante'), 'ZP-10005E', 2, 36.00, '2026-12-18', 'used', '2026-12-18 14:20:00'),
