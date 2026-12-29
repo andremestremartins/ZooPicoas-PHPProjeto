@@ -68,3 +68,114 @@
     background: #f7f7f2;
     min-height: 45vh;
 }
+
+.especies-cabecalho-lista {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.especies-cabecalho-lista h2 {
+    font-size: 28px;
+    letter-spacing: -0.6px;
+    color: #18201c;
+}
+
+.especies-cabecalho-lista span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #5c6660;
+}
+
+.animais-vazio {
+    padding: 32px;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid rgba(24, 32, 28, 0.08);
+    color: #5c6660;
+}
+
+.animais-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.animal-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(24, 32, 28, 0.08);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.animal-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+}
+
+.animal-card-media {
+    position: relative;
+    height: 200px;
+    background: #e9ebe4;
+    overflow: hidden;
+}
+
+.animal-card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.animal-estado {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(24, 32, 28, 0.82);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    backdrop-filter: blur(6px);
+}
+
+.animal-card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.animal-card-body h3 {
+    font-size: 19px;
+    line-height: 1.25;
+    color: #18201c;
+    margin-bottom: 8px;
+}
+
+.animal-descricao {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #525d56;
+    margin-bottom: 16px;
+}
+
+.animal-meta {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid rgba(24, 32, 28, 0.08);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary);
+}

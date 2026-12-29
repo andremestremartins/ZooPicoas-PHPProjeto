@@ -1,4 +1,3 @@
-
 const header = document.getElementById('header');
 const logo = document.querySelector('.logo-container img');
 const PesquiseHeader = document.querySelector('.pesquiseMode');
@@ -16,31 +15,51 @@ window.addEventListener('scroll', () => {
 function PesquiseMode(bool) {
     header.classList.toggle('none', bool);
     PesquiseHeader.classList.toggle('none', !bool);
-    
 }
 
+const url = 'http://localhost/PHP/ZooPicoas-PHPProjeto/api/bot.php';
 const FormularioBot = document.getElementById('FormularioBot');
 const BotMensagens = document.getElementById('BotMensagens');
-const CampoMensagemBot = document.getElementById('CampoMensagemBot');
+const CampoMensagem = document.getElementById('CampoMensagem');
 
+function MostrarMensagens(mensagemUtilizador, mensagemBot) {
+    const BalaoUtilizador = document.createElement('div');
+    BalaoUtilizador.className = 'MensagemUtilizador';
+    BalaoUtilizador.textContent = mensagemUtilizador;
+    BotMensagens.appendChild(BalaoUtilizador);
 
-if (FormularioBot && BotMensagens && CampoMensagemBot) {
-    FormularioBot.addEventListener('submit', (evento) => {
+    const BalaoBot = document.createElement('div');
+    BalaoBot.className = 'MensagemBot';
+    BalaoBot.innerHTML = mensagemBot.replace(/\n/g, '<br>');
+    BotMensagens.appendChild(BalaoBot);
+
+    CampoMensagem.value = '';
+    BotMensagens.scrollTop = BotMensagens.scrollHeight;
+}
+
+if (FormularioBot && BotMensagens && CampoMensagem) {
+    FormularioBot.addEventListener('submit', async (evento) => {
         evento.preventDefault();
-        const Texto = CampoMensagemBot.value.trim();
-        if (!Texto) return;
 
-        const BalaoUtilizador = document.createElement('div');
-        BalaoUtilizador.className = 'MensagemUtilizador';
-        BalaoUtilizador.textContent = Texto;
-        BotMensagens.appendChild(BalaoUtilizador);
+        const MensagemUtilizador = CampoMensagem.value.trim();
+        if (!MensagemUtilizador) return;
 
-        const BalaoBot = document.createElement('div');
-        BalaoBot.className = 'MensagemBot';
-        BalaoBot.textContent =  null;
-        BotMensagens.appendChild(BalaoBot);
+        try {
+            const res = await fetch(url, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: MensagemUtilizador }),
+            });
 
-        CampoMensagemBot.value = '';
-        BotMensagens.scrollTop = BotMensagens.scrollHeight;
+            if (!res.ok) {
+                throw new Error(`Response status: ${res.status}`);
+            }
+
+            const data = await res.json();
+            MostrarMensagens(MensagemUtilizador, data.reply ?? 'Sem resposta.');
+        } catch (error) {
+            console.error(error.message);
+            MostrarMensagens(MensagemUtilizador, 'Erro ao contactar o bot.');
+        }
     });
 }

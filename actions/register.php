@@ -23,7 +23,7 @@ if (
     exit();
 }
 
-$checkEmail = $pdo->prepare("SELECT id FROM users WHERE email = :email");
+$checkEmail = $pdo->prepare("SELECT id FROM utilizadores WHERE email = :email");
 $checkEmail->execute([":email" => $email]);
 if ($checkEmail->fetch()) {
     header("Location: ../register.php?error=email");
@@ -31,13 +31,13 @@ if ($checkEmail->fetch()) {
 }
 
 $stmt = $pdo->prepare(
-    "INSERT INTO users (name, email, password, role)
-     VALUES (:name, :email, :password, 'user')"
+    "INSERT INTO utilizadores (nome, email, palavra_passe, funcao)
+     VALUES (:nome, :email, :palavra_passe, 'utilizador')"
 );
 $stmt->execute([
-    ":name" => $name,
+    ":nome" => $name,
     ":email" => $email,
-    ":password" => password_hash($password, PASSWORD_DEFAULT),
+    ":palavra_passe" => password_hash($password, PASSWORD_DEFAULT),
 ]);
 
 session_regenerate_id(true);

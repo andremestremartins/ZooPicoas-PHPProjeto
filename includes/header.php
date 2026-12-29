@@ -5,6 +5,8 @@ require_once __DIR__ . "/../config/session.php";
 $tituloPagina = $tituloPagina ?? $pageTitle ?? "ZooPicoas";
 $estilosPagina = $estilosPagina ?? $pageStyles ?? [];
 
+require_once "chatbot.php";
+
 ?>
 <!DOCTYPE html> 
 <html lang="pt">
