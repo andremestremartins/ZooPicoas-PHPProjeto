@@ -1,12 +1,12 @@
 <div class="mainBot">
-    <img src="./assets/images/logoChatbot.png" id="chatbotIMG" alt="Tico Chatbot" onclick="this.parentElement.classList.add('aberto')">
+    <img src="./assets/images/logoChatbot.png" id="chatbotIMG" alt="Tico Chatbot">
 
     <div class="chabotOpen">
         <div class="CabecalhoBot">
             <div>
                 <h1>Tico · Assistente ZooPicoas</h1>
             </div>
-            <button type="button" class="FecharBot" aria-label="Fechar chat" onclick="this.closest('.mainBot').classList.remove('aberto')">
+            <button type="button" class="FecharBot" aria-label="Fechar chat">
                 <i class="fa-solid fa-xmark"></i>
             </button>
         </div>

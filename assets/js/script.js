@@ -17,6 +17,20 @@ function PesquiseMode(bool) {
     PesquiseHeader.classList.toggle('none', !bool);
 }
 
+const mainBot = document.querySelector('.mainBot');
+const chatbotIMG = document.getElementById('chatbotIMG');
+const FecharBot = document.querySelector('.FecharBot');
+
+if (mainBot && chatbotIMG && FecharBot) {
+    chatbotIMG.addEventListener('click', () => {
+        mainBot.classList.add('aberto');
+    });
+
+    FecharBot.addEventListener('click', () => {
+        mainBot.classList.remove('aberto');
+    });
+}
+
 const url = 'http://localhost/PHP/ZooPicoas-PHPProjeto/api/bot.php';
 const FormularioBot = document.getElementById('FormularioBot');
 const BotMensagens = document.getElementById('BotMensagens');
