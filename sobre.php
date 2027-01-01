@@ -19,23 +19,23 @@ require_once "includes/header.php";
     <section class="SecaoPagina">
         <div class="PaginaContainer">
             <div class="GrelhaTresColunas">
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-paw"></i></div>
                     <h3>A nossa missão</h3>
                     <p>Aproximar os visitantes da natureza, promovendo o respeito pelos animais e a proteção dos habitats naturais.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-graduation-cap"></i></div>
                     <h3>Educação ambiental</h3>
                     <p>Recebemos escolas e famílias durante todo o ano com visitas guiadas e atividades educativas ao ar livre.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-leaf"></i></div>
                     <h3>Espaços naturais</h3>
                     <p>Habitats pensados para o bem-estar animal, com zonas verdes amplas, sombra natural e áreas de descanso.</p>
-                </article>
+                </div>
             </div>
         </div>
     </section>

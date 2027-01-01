@@ -5,8 +5,6 @@ require_once __DIR__ . "/../config/session.php";
 $tituloPagina = $tituloPagina ?? $pageTitle ?? "ZooPicoas";
 $estilosPagina = $estilosPagina ?? $pageStyles ?? [];
 
-require_once "chatbot.php";
-
 ?>
 <!DOCTYPE html> 
 <html lang="pt">
@@ -122,7 +120,7 @@ require_once "chatbot.php";
 
     <div class="nav-actions">
         <?php if (isset($_SESSION["user_id"])): ?>
-            <span class="account-name"><?= htmlspecialchars($_SESSION["name"], ENT_QUOTES, "UTF-8"); ?></span>
+            <a href="profile.php?id=<?= htmlspecialchars($_SESSION["user_id"]);?>" class="account-name" style="text-decoration: 0;"><?= htmlspecialchars($_SESSION["name"]); ?></a>
             <a href="logout.php" class="profile-btn" aria-label="Terminar sessão">
                 <i class="fa-solid fa-right-from-bracket"></i>
             </a>

@@ -18,111 +18,154 @@ require_once "includes/header.php";
         </div>
     </section>
 
-    <section id="animaisDestaque" class="home-section">
+    <section id="servicos" class="home-section">
         <div class="container">
             <div class="section-top">
-                <h2>Animais em destaque</h2>
-                <a href="animais.php" class="simple-link">Ver todos</a>
+                <h2>Os Nossos Serviços</h2>
             </div>
 
             <div class="featured-grid">
-                <article class="animal-item">
-                    <div class="animal-photo">
-                        <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1200&q=85" alt="Panda gigante">
+                <div class="service-item" id="s1">
+                    <div class="service-content">
+                        <h3>Restauração</h3>
+                        <p>Refeições rápidas, bebidas e zonas de piquenique com sombra ao longo do parque.</p>
+                        <a href="mapa.php" class="service-btn">Saber mais</a>
                     </div>
-                    <div class="animal-meta">
-                        <h3>Panda gigante</h3>
-                        <p>Mamífero</p>
+                    <div class="service-image">
+                        <img src="./assets/images/home/Restauração.png" alt="Cafetaria e merendas">
                     </div>
-                </article>
+                </div>
 
-                <article class="animal-item">
-                    <div class="animal-photo">
-                        <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=1200&q=85" alt="Leão">
+                <div class="service-item" id="s2">
+                    <div class="service-content">
+                        <h3>Loja de recordações</h3>
+                        <p>Peluches, livros educativos e lembranças inspiradas nos animais do ZooPicoas.</p>
+                        <a href="mapa.php" class="service-btn">Saber mais</a>
                     </div>
-                    <div class="animal-meta">
-                        <h3>Leão</h3>
-                        <p>Mamífero</p>
+                    <div class="service-image">
+                        <img src="./assets/images/home/LojaRecordações.png" alt="Loja de recordações">
                     </div>
-                </article>
+                </div>
 
-                <article class="animal-item">
-                    <div class="animal-photo">
-                        <img src="https://images.unsplash.com/photo-1557409518-691f9c6b1dc0?auto=format&fit=crop&w=1200&q=85" alt="Arara-vermelha">
+                <div class="service-item" id="s3">
+                    <div class="service-content">
+                        <h3>Apoio e bilheteira</h3>
+                        <p>Bilheteira na entrada sul, casas de banho em todas as zonas e primeiros socorros.</p>
+                        <a href="localizacao.php" class="service-btn">Saber mais</a>
                     </div>
-                    <div class="animal-meta">
-                        <h3>Arara-vermelha</h3>
-                        <p>Ave</p>
+                    <div class="service-image">
+                        <img src="./assets/images/home/ApoioBilheteira.png" alt="Apoio e bilheteira">
                     </div>
-                </article>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="home-section home-section-alt">
+    <section id="donativo" class="donativo-banner">
+        <div class="donativo-media">
+            <img src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=1400&q=85" alt="Primata no ZooPicoas">
+        </div>
+        <div class="donativo-painel">
+            <span class="donativo-eyebrow">Apoia a nossa missão</span>
+            <h2>Cada gesto protege<br><span>a vida selvagem.</span></h2>
+            <a href="donativo.php" class="donativo-cta">Fazer donativo</a>
+        </div>
+    </section>
+
+    <section id="destaques" class="home-section">
         <div class="container">
-            <div class="info-split">
-                <div class="info-text">
-                    <h2>Informações da visita</h2>
-                    <p>Tudo o que precisas para planear a ida ao zoo.</p>
-
-                    <dl class="info-list">
-                        <div>
-                            <dt>Horário</dt>
-                            <dd>Todos os dias, 10:00 às 18:00</dd>
-                        </div>
-                        <div>
-                            <dt>Morada</dt>
-                            <dd>Picoas, Lisboa</dd>
-                        </div>
-                        <div>
-                            <dt>Bilhetes</dt>
-                            <dd><a href="precos.php">Ver preços</a> · <a href="bilhetes.php">Comprar online</a></dd>
-                        </div>
-                    </dl>
-
-                    <div class="info-links">
-                        <a href="mapa.php" class="button button-dark">Mapa do zoo</a>
-                        <a href="localizacao.php" class="simple-link">Como chegar</a>
-                    </div>
+            <div class="numeros-grid">
+                <div class="numero-item">
+                    <strong>+120</strong>
+                    <span>Espécies no parque</span>
                 </div>
-
-                <div class="info-photo">
-                    <img src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=1400&q=85" alt="Primata no ZooPicoas">
+                <div class="numero-item">
+                    <strong>4</strong>
+                    <span>Habitats temáticos</span>
+                </div>
+                <div class="numero-item">
+                    <strong>365</strong>
+                    <span>Dias aberto por ano</span>
+                </div>
+                <div class="numero-item">
+                    <strong>+20</strong>
+                    <span>Atividades por semana</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="home-section">
+    <section id="semanal" class="home-section home-section-alt">
         <div class="container">
             <div class="section-top">
-                <h2>Classes de animais</h2>
-                <a href="animais.php" class="simple-link">Abrir página</a>
+                <h2>Planeamento Semanal</h2>
+                <a href="horarios.php" class="simple-link">Ver horários</a>
             </div>
 
-            <div class="classes-row">
-                <a href="animais.php" class="class-box">
-                    <img src="./assets/images/animais/TigreMamiferoDIV.png" alt="Mamíferos">
-                    <strong>Mamíferos</strong>
-                </a>
-                <a href="animais.php" class="class-box">
-                    <img src="./assets/images/animais/PapagaioAveDIV.png" alt="Aves">
-                    <strong>Aves</strong>
-                </a>
-                <a href="animais.php" class="class-box">
-                    <img src="./assets/images/animais/CamaleaoReptilDIV.png" alt="Répteis">
-                    <strong>Répteis</strong>
-                </a>
-                <a href="animais.php" class="class-box">
-                    <img src="./assets/images/animais/SapoAnfibioDIV.png" alt="Anfíbios e Outros">
-                    <strong>Anfíbios e Outros</strong>
-                </a>
+            <div class="semanal-grid">
+                <div class="semanal-card">
+                    <span class="semanal-dia">Seg · Ter</span>
+                    <h3>Visitas Escolares</h3>
+                    <p>Percursos guiados e atividades educativas com os nossos biólogos durante a manhã.</p>
+                    <small><i class="fa-regular fa-clock"></i> 10:30 – 13:00</small>
+                </div>
+
+                <div class="semanal-card">
+                    <span class="semanal-dia">Qua · Qui</span>
+                    <h3>Bastidores do Zoo</h3>
+                    <p>Conhece como preparamos a alimentação dos grandes felinos e primatas.</p>
+                    <small><i class="fa-regular fa-clock"></i> 14:30 – 16:00</small>
+                </div>
+
+                <div class="semanal-card">
+                    <span class="semanal-dia">Sexta</span>
+                    <h3>Tarde Tropical</h3>
+                    <p>Apresentação especial de aves tropicais, répteis e anfíbios no aviário.</p>
+                    <small><i class="fa-regular fa-clock"></i> 15:00 – 17:00</small>
+                </div>
+
+                <div class="semanal-card">
+                    <span class="semanal-dia">Sáb · Dom</span>
+                    <h3>Fim de Semana em Família</h3>
+                    <p>Alimentações comentadas, oficinas infantis e sessões fotográficas no parque.</p>
+                    <small><i class="fa-regular fa-clock"></i> 11:00 – 17:30</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter" class="home-section newsletter-section">
+        <div class="container">
+            <div class="newsletter-box">
+                <div class="newsletter-texto">
+                    <h2>Subscreve a nossa newsletter</h2>
+                    <p>Recebe novidades do zoo, nascimentos de novos animais e eventos especiais.</p>
+                </div>
+                <form id="FormNewsletter" class="newsletter-form" action="./actions/newsletter.php" method="post">
+                    <input type="email" id="EmailNewsletter" placeholder="O teu email..." required name="email">
+                    <button type="submit" class="button button-primary">Subscrever</button>
+                </form>
+                <?php if (isset($_GET["newsletter"])): ?>
+                    <?php
+                    $mensagensNewsletter = [
+                        "ok" => "Obrigado! Foste subscrito na newsletter do ZooPicoas.",
+                        "exists" => "Este email já está subscrito na newsletter.",
+                        "invalid" => "Por favor, indica um email válido.",
+                        "removed" => "Subscrição cancelada com sucesso.",
+                        "notfound" => "Esse email não foi encontrado na newsletter.",
+                    ];
+                    $estadoNewsletter = $_GET["newsletter"];
+                    ?>
+                    <?php if (isset($mensagensNewsletter[$estadoNewsletter])): ?>
+                        <p id="MsgNewsletter" class="newsletter-ok visivel"><?= htmlspecialchars($mensagensNewsletter[$estadoNewsletter], ENT_QUOTES, "UTF-8"); ?></p>
+                    <?php endif; ?>
+                <?php endif; ?>
             </div>
         </div>
     </section>
 </main>
 
 <?php
+require_once "includes/chatbot.php";
 require_once "includes/end.php";
 ?>

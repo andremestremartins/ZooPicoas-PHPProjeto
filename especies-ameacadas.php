@@ -24,29 +24,29 @@ require_once "includes/header.php";
             </div>
 
             <div class="GrelhaDuasColunas">
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-paw"></i></div>
                     <h3>Lince-ibérico</h3>
                     <p>Considerado um dos felinos mais ameaçados da Europa. A recuperação dos seus habitats e a proteção da fauna local têm sido essenciais para o aumento da população.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-leaf"></i></div>
                     <h3>Panda-gigante</h3>
                     <p>Nativo das florestas de bambu da China, depende da preservação contínua destas áreas para garantir alimentação e abrigo.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-earth-europe"></i></div>
                     <h3>Arara-vermelha</h3>
                     <p>Ameaçada pela desflorestação e pelo tráfico ilegal de animais selvagens. Vive em zonas tropicais e desempenha um papel importante na dispersão de sementes.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-droplet"></i></div>
                     <h3>Axolote</h3>
                     <p>Anfíbio único conhecido pela capacidade de regeneração. Encontra-se em estado crítico devido à poluição e redução das águas doces onde habita.</p>
-                </article>
+                </div>
             </div>
         </div>
     </section>

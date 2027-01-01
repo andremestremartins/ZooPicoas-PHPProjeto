@@ -19,7 +19,7 @@ require_once "includes/header.php";
     <section class="SecaoPagina">
         <div class="PaginaContainer">
             <div class="GrelhaDuasColunas">
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-regular fa-clock"></i></div>
                     <h3>Horário geral do parque</h3>
                     <div class="ListaSimples" style="margin-top: 16px;">
@@ -36,9 +36,9 @@ require_once "includes/header.php";
                             <span>10:00 – 17:00</span>
                         </div>
                     </div>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-calendar-day"></i></div>
                     <h3>Alimentação e apresentações</h3>
                     <div class="ListaSimples" style="margin-top: 16px;">
@@ -55,7 +55,7 @@ require_once "includes/header.php";
                             <span>16:00</span>
                         </div>
                     </div>
-                </article>
+                </div>
             </div>
         </div>
     </section>

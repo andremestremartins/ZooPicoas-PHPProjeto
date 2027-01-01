@@ -19,23 +19,23 @@ require_once "includes/header.php";
     <section class="SecaoPagina">
         <div class="PaginaContainer">
             <div class="GrelhaTresColunas">
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-leaf"></i></div>
                     <h3>Preservação de habitats</h3>
                     <p>Apoiamos projetos de reflorestação e recuperação de ecossistemas naturais em Portugal e no estrangeiro.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-earth-europe"></i></div>
                     <h3>Programas de reprodução</h3>
                     <p>Participamos em redes europeias para garantir a diversidade genética de espécies ameaçadas.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-seedling"></i></div>
                     <h3>Sustentabilidade</h3>
                     <p>Reduzimos plásticos no parque, reutilizamos água da chuva e compostamos resíduos orgânicos.</p>
-                </article>
+                </div>
             </div>
 
             <div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px;">

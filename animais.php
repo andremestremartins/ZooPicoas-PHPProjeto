@@ -18,7 +18,7 @@ require_once "includes/header.php";
         </div>
 
         <div class="classes-grid">
-            <article class="classeContainer classe-mamiferos">
+            <div class="classeContainer classe-mamiferos">
                 <div class="classe-info">
                     <div>
                         <h2>Mamíferos</h2>
@@ -27,9 +27,9 @@ require_once "includes/header.php";
                     <a href="especies.php?especie=mamiferos" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/TigreMamiferoDIV.png" class="tigre" alt="Mamíferos">
-            </article>
+            </div>
 
-            <article class="classeContainer classe-aves"> 
+            <div class="classeContainer classe-aves"> 
                 <div class="classe-info">
                     <div>
                         <h2>Aves</h2>
@@ -38,9 +38,9 @@ require_once "includes/header.php";
                     <a href="especies.php?especie=aves" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/PapagaioAveDIV.png" class="papagaio" alt="Aves">
-            </article>
+            </div>
 
-            <article class="classeContainer classe-repteis">
+            <div class="classeContainer classe-repteis">
                 <div class="classe-info">
                     <div>
                         <h2>Répteis</h2>
@@ -49,9 +49,9 @@ require_once "includes/header.php";
                     <a href="especies.php?especie=repteis" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/CamaleaoReptilDIV.png" class="camaleao" alt="Répteis">
-            </article>
+            </div>
 
-            <article class="classeContainer classe-anfibios">
+            <div class="classeContainer classe-anfibios">
                 <div class="classe-info">
                     <div>
                         <h2>Anfíbios e Outros</h2>
@@ -60,7 +60,7 @@ require_once "includes/header.php";
                     <a href="especies.php?especie=anfibios" class="classe-cta">Explorar <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <img src="./assets/images/animais/SapoAnfibioDIV.png" class="sapo" alt="Anfíbios e Outros">
-            </article>
+            </div>
         </div>
     </section>
 </main>

@@ -19,32 +19,32 @@ require_once "includes/header.php";
     <section class="SecaoPagina">
         <div class="PaginaContainer">
             <div class="GrelhaTresColunas">
-                <article class="CartaoInfo CartaoPreco">
+                <div class="CartaoInfo CartaoPreco">
                     <div>
                         <h3>Criança</h3>
                         <p>Dos 3 aos 12 anos. Menores de 3 anos têm entrada gratuita.</p>
                         <div class="ValorPreco">12,00 €</div>
                     </div>
                     <a href="bilhetes.php" class="button button-dark">Comprar bilhete</a>
-                </article>
+                </div>
 
-                <article class="CartaoInfo CartaoPreco Destaque">
+                <div class="CartaoInfo CartaoPreco Destaque">
                     <div>
                         <h3>Adulto</h3>
                         <p>Dos 13 aos 64 anos. Acesso completo a todas as zonas do zoo.</p>
                         <div class="ValorPreco">18,00 €</div>
                     </div>
                     <a href="bilhetes.php" class="button button-primary">Comprar bilhete</a>
-                </article>
+                </div>
 
-                <article class="CartaoInfo CartaoPreco">
+                <div class="CartaoInfo CartaoPreco">
                     <div>
                         <h3>Sénior</h3>
                         <p>A partir dos 65 anos, mediante apresentação de documento.</p>
                         <div class="ValorPreco">14,00 €</div>
                     </div>
                     <a href="bilhetes.php" class="button button-dark">Comprar bilhete</a>
-                </article>
+                </div>
             </div>
         </div>
     </section>

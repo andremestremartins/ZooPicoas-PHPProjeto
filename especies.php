@@ -91,7 +91,7 @@ require_once "includes/functions.php"
                         <?php
                         $imagem = $animal["imagem"] ?: $fallbackImagem;
                         ?>
-                        <article class="animal-card">
+                        <div class="animal-card">
                             <div class="animal-card-media">
                                 <img
                                     src="./assets/images/animais/<?= htmlspecialchars($imagem, ENT_QUOTES, "UTF-8"); ?>"
@@ -112,7 +112,7 @@ require_once "includes/functions.php"
                                     </div>
                                 <?php endif; ?>
                             </div>
-                        </article>
+                        </div>
                     <?php endforeach; ?>
                 </div>
             <?php endif; ?>

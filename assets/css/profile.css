@@ -1,0 +1,695 @@
+/* Página de Perfil - ZooPicoas */
+
+.PerfilHero {
+    padding-bottom: 48px;
+}
+
+.PerfilCabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.PerfilIdentidade {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.PerfilAvatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.PerfilInfo h1 {
+    font-size: clamp(28px, 3.8vw, 42px);
+    line-height: 1.15;
+}
+
+.PerfilInfo .PerfilSubtitulo {
+    margin-top: 6px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.78);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.PerfilStats {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.StatBox {
+    min-width: 130px;
+    padding: 14px 20px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.StatBox strong {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.1;
+}
+
+.StatBox span {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* Barra de separadores (Tabs) */
+.PerfilTabsBarra {
+    background: #ffffff;
+    border-bottom: 1px solid #e6e7e2;
+}
+
+.PerfilTabs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.PerfilTabBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 20px;
+    background: transparent;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: #5d665f;
+    white-space: nowrap;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.PerfilTabBtn:hover {
+    color: #18201c;
+}
+
+.PerfilTabBtn.ativo {
+    color: #18201c;
+    border-bottom-color: var(--primary);
+}
+
+.PerfilTabBtn .TabContador {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 22px;
+    padding: 0 7px;
+    border-radius: 9999px;
+    background: #eef0eb;
+    color: #18201c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.PerfilTabBtn.ativo .TabContador {
+    background: var(--primary-light);
+    color: var(--primary-hover);
+}
+
+/* Painéis */
+.PerfilPainel {
+    display: none;
+}
+
+.PerfilPainel.ativo {
+    display: block;
+}
+
+.PainelTopo {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+}
+
+.PainelTopo h2 {
+    font-size: clamp(22px, 2.8vw, 28px);
+    letter-spacing: -0.5px;
+    color: #18201c;
+}
+
+.PainelTopo p {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #5d665f;
+}
+
+/* Grelha de Animais Favoritos */
+.FavoritosGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.FavoritoCard {
+    background: #ffffff;
+    border: 1px solid #e6e7e2;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.FavoritoCard:hover {
+    transform: translateY(-2px);
+    border-color: #d0d3ca;
+    box-shadow: 0 12px 28px -18px rgba(24, 32, 28, 0.28);
+}
+
+.FavoritoFoto {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: #e5e5e0;
+    overflow: hidden;
+}
+
+.FavoritoFoto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.FavoritoCard:hover .FavoritoFoto img {
+    transform: scale(1.04);
+}
+
+.BtnRemoverFav {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 0;
+    background: rgba(255, 255, 255, 0.94);
+    color: #d94646;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.BtnRemoverFav:hover {
+    transform: scale(1.08);
+    background: #ffffff;
+}
+
+.EtiquetaClasse {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    background: rgba(24, 32, 28, 0.78);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+}
+
+.FavoritoCorpo {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.FavoritoCorpo h3 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #18201c;
+}
+
+.FavoritoCorpo .NomeCientifico {
+    margin-top: 2px;
+    font-size: 13px;
+    font-style: italic;
+    color: #6b7280;
+}
+
+.FavoritoCorpo p.DescricaoFav {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5d665f;
+    flex: 1;
+}
+
+.FavoritoRodape {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #eef0eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.LinkVerEspecie {
+    color: var(--primary-hover);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.LinkVerEspecie:hover {
+    text-decoration: underline;
+}
+
+.LinkRemoverTexto {
+    background: transparent;
+    border: 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.LinkRemoverTexto:hover {
+    color: #d94646;
+}
+
+/* Estado vazio */
+.EstadoVazio {
+    display: none;
+    text-align: center;
+    padding: 56px 24px;
+    background: #ffffff;
+    border: 1px dashed #d0d3ca;
+    border-radius: 8px;
+}
+
+.EstadoVazio.Visivel {
+    display: block;
+}
+
+.EstadoVazio i {
+    font-size: 36px;
+    color: #c2c6bc;
+    margin-bottom: 14px;
+}
+
+.EstadoVazio h3 {
+    font-size: 19px;
+    color: #18201c;
+}
+
+.EstadoVazio p {
+    margin: 8px auto 22px;
+    max-width: 400px;
+    font-size: 14px;
+    color: #5d665f;
+}
+
+/* Filtros dos bilhetes */
+.FiltrosBilhetes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.FiltroBtn {
+    padding: 8px 16px;
+    border-radius: 9999px;
+    border: 1px solid #d5d7d0;
+    background: #ffffff;
+    color: #18201c;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.FiltroBtn:hover {
+    border-color: #18201c;
+}
+
+.FiltroBtn.ativo {
+    background: #18201c;
+    border-color: #18201c;
+    color: #ffffff;
+}
+
+/* Lista de Bilhetes */
+.BilhetesLista {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.BilheteCard {
+    background: #ffffff;
+    border: 1px solid #e6e7e2;
+    border-radius: 8px;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 24px;
+    align-items: center;
+}
+
+.BilheteCard.oculto {
+    display: none;
+}
+
+.BilheteQrMini {
+    width: 78px;
+    height: 78px;
+    border-radius: 8px;
+    background: #f7f7f2;
+    border: 1px solid #e6e7e2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: #18201c;
+}
+
+.BilheteCard.utilizado .BilheteQrMini {
+    color: #9ca3af;
+    opacity: 0.7;
+}
+
+.BilheteTopo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.BilheteTopo h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #18201c;
+}
+
+.BadgeEstado {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.BadgeEstado.ativo {
+    background: #e9f7ef;
+    color: #1e6b3b;
+}
+
+.BadgeEstado.utilizado {
+    background: #eef0eb;
+    color: #5d665f;
+}
+
+.BilheteMeta {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    font-size: 14px;
+    color: #5d665f;
+}
+
+.BilheteMeta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.BilheteMeta i {
+    color: var(--primary);
+    width: 14px;
+    text-align: center;
+}
+
+.BilheteAcoes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.BilheteTotal {
+    font-size: 22px;
+    font-weight: 700;
+    color: #18201c;
+}
+
+.BtnVerBilhete {
+    min-height: 40px;
+    padding: 0 16px;
+    border: 1px solid #d5d7d0;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #18201c;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.BtnVerBilhete:hover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+    color: var(--primary-hover);
+}
+
+.CtaComprarBilhetes {
+    margin-top: 28px;
+    padding: 24px 28px;
+    background: #ffffff;
+    border: 1px solid #e6e7e2;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.CtaComprarBilhetes h3 {
+    font-size: 18px;
+    color: #18201c;
+}
+
+.CtaComprarBilhetes p {
+    margin-top: 4px;
+    font-size: 14px;
+    color: #5d665f;
+}
+
+/* Modal de comprovativo */
+.ModalBilhete {
+    position: fixed;
+    inset: 0;
+    z-index: 1500;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(10, 15, 12, 0.65);
+    backdrop-filter: blur(3px);
+}
+
+.ModalBilhete.aberto {
+    display: flex;
+}
+
+.ModalBilheteConteudo {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.ModalBilheteTopo {
+    background: #18201c;
+    color: #ffffff;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ModalBilheteTopo h3 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.ModalFechar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 0;
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+
+.ModalFechar:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.ModalBilheteCorpo {
+    padding: 28px 24px 24px;
+    text-align: center;
+}
+
+.ModalQrCaixa {
+    width: 156px;
+    height: 156px;
+    margin: 0 auto 18px;
+    border-radius: 10px;
+    border: 2px dashed #d0d3ca;
+    background: #f7f7f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 96px;
+    color: #18201c;
+}
+
+.ModalCodigo {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 6px;
+    background: var(--primary-light);
+    color: var(--primary-hover);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    margin-bottom: 16px;
+}
+
+.ModalDetalhes {
+    text-align: left;
+    border-top: 1px solid #e6e7e2;
+    margin-top: 8px;
+}
+
+.ModalDetalhes div {
+    display: flex;
+    justify-content: space-between;
+    padding: 11px 0;
+    border-bottom: 1px solid #eef0eb;
+    font-size: 14px;
+}
+
+.ModalDetalhes span {
+    color: #5d665f;
+}
+
+.ModalDetalhes strong {
+    color: #18201c;
+}
+
+/* Responsividade */
+@media (max-width: 960px) {
+    .FavoritosGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .BilheteCard {
+        grid-template-columns: auto 1fr;
+    }
+
+    .BilheteAcoes {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 16px;
+        border-top: 1px solid #eef0eb;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .FavoritosGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .PerfilIdentidade {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .PerfilAvatar {
+        width: 68px;
+        height: 68px;
+        font-size: 24px;
+    }
+
+    .BilheteCard {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .BilheteQrMini {
+        width: 64px;
+        height: 64px;
+        font-size: 32px;
+    }
+
+    .BilheteAcoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .BtnVerBilhete {
+        justify-content: center;
+    }
+}

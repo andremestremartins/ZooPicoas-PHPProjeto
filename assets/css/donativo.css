@@ -1,0 +1,77 @@
+/* Página de Donativo - ZooPicoas */
+
+.DonativoLayout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.DonativoResumo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.ValoresRapidos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.ValorOpcao {
+    cursor: pointer;
+    position: relative;
+}
+
+.ValorOpcao input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.ValorOpcao span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 10px;
+    border-radius: 6px;
+    border: 1.5px solid #d5d7d0;
+    background: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    color: #18201c;
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.ValorOpcao input:checked + span {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.ValorOpcao span:hover {
+    border-color: var(--primary);
+}
+
+.MensagemErro {
+    padding: 14px 16px;
+    border-radius: 6px;
+    background: #fdf2f2;
+    border: 1px solid #f5c2c2;
+    color: #a61b1b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .DonativoLayout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .ValoresRapidos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

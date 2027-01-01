@@ -44,6 +44,20 @@ function insert(PDO $pdo, string $sql, array $params = []): string
     return $pdo->lastInsertId();
 }
 
+function put(PDO $pdo, string $sql, array $params = []): int
+{
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute($params);
+    return $stmt->rowCount();
+}
+
+function delete(PDO $pdo, string $sql, array $params = []): int
+{
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute($params);
+    return $stmt->rowCount();
+}
+
 function normalizarTextoBot(string $texto): string
 {
     $texto = mb_strtolower(trim($texto), "UTF-8");
@@ -237,3 +251,4 @@ function darMensagemBot(PDO $pdo, string $msgUtil): string
 
     return "Não percebi. Tenta perguntar algo sobre o Zoo, Preços, Bilhetes, Localização ou Horários, ou expressa-te com outras palavras!";
 }
+ 

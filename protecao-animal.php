@@ -19,23 +19,23 @@ require_once "includes/header.php";
     <section class="SecaoPagina">
         <div class="PaginaContainer">
             <div class="GrelhaTresColunas">
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-stethoscope"></i></div>
                     <h3>Cuidados veterinários</h3>
                     <p>Acompanhamento clínico diário com medicina preventiva, check-ups regulares e centro veterinário próprio.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-apple-whole"></i></div>
                     <h3>Nutrição equilibrada</h3>
                     <p>Dietas preparadas à medida para cada espécie, respeitando os ciclos naturais e necessidades nutricionais.</p>
-                </article>
+                </div>
 
-                <article class="CartaoInfo">
+                <div class="CartaoInfo">
                     <div class="IconeCartao"><i class="fa-solid fa-shield-heart"></i></div>
                     <h3>Enriquecimento ambiental</h3>
                     <p>Espaços adaptados com estímulos naturais para incentivar comportamentos próprios de cada animal.</p>
-                </article>
+                </div>
             </div>
         </div>
     </section>
